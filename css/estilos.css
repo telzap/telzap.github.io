@@ -223,3 +223,14 @@ footer a { color: var(--blanco); }
 }
 .redes a:hover { background: var(--oro); color: var(--noche); }
 .redes svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+
+/* Portada en notebooks y pantallas bajas */
+@media (min-width: 861px) and (max-height: 760px) {
+  .portada { min-height: calc(100svh - 72px); }
+  .portada h1 { font-size: 2.6rem; }
+  .portada p { margin-top: 14px; font-size: 1.05rem; }
+  .portada-texto { padding-top: 24px; padding-bottom: 116px; }
+  .portada .acciones { margin-top: 22px; }
+  .portada-foto { object-position: 38% 30%; }
+  .pulso { height: 90px; bottom: 12px; }
+}
