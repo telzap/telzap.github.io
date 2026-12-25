@@ -213,3 +213,13 @@ footer a { color: var(--blanco); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+/* Redes sociales */
+.redes { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+.redes a {
+  display: inline-flex; align-items: center; gap: 10px;
+  min-height: 48px; padding: 8px 18px;
+  border: 2px solid var(--oro); border-radius: 6px;
+  color: var(--blanco); font-weight: 600; text-decoration: none;
+}
+.redes a:hover { background: var(--oro); color: var(--noche); }
+.redes svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
